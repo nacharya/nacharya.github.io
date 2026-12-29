@@ -22,9 +22,11 @@ This is why I enjoy the full path, from storage and processing to the context la
 
 ---
 
-## Technology and Products
+## Technology, Products and Customers
 
 Technology is now woven into every part of life — whether you are building enterprise platforms or consumer products, it shapes culture, efficiency, relationships, creativity, and the products themselves. I have spent my career at that intersection, working across cloud infrastructure, data engineering, and applied AI to build things that are actually useful.
+
+Customers matter most, because a product only has value when it solves a real problem for the people who use it.
 
 ---
 

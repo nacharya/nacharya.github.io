@@ -25,7 +25,7 @@ recentLimit = 5
 [author]
   name = "N Acharya"
   image = "nacharya.jpg"
-  headline = "Products & Architecture"
+  headline = "Products, Architecture and Customers"
   bio = "Cloud, Data Engineering, Data Science & AI"
   links = [
     { github = "https://github.com/nacharya" },
