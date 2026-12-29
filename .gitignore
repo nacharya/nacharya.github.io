@@ -1,1 +1,4 @@
 .DS_Store
+
+# Built by Hugo. GitHub Actions makes its own copy
+/public/
