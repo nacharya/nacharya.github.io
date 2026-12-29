@@ -1,0 +1,19 @@
+{{/* Replaces the theme's version. Analytics cookies stay off in the EEA, the UK and
+     Switzerland unless the visitor agrees in the AdSense consent message. The defaults
+     must be set before the Google tag loads. Ad features are off: this only counts readers. */}}
+{{ $id := site.Config.Services.GoogleAnalytics.ID }}
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'analytics_storage': 'denied',
+    'wait_for_update': 500,
+    'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']
+  });
+  gtag('js', new Date());
+  gtag('config', '{{ $id }}', {
+    'allow_google_signals': false,
+    'allow_ad_personalization_signals': false
+  });
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ $id }}"></script>
