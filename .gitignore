@@ -2,3 +2,6 @@
 
 # Built by Hugo. GitHub Actions makes its own copy
 /public/
+
+# Resized images Hugo makes during a build or preview
+/resources/_gen/images/

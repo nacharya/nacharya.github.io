@@ -6,13 +6,19 @@ draft: false
 
 {{< figure src="nacharya-scene.jpg" alt="Illustration of N Acharya at a desk overlooking the coast at sunset" >}}
 
-## Data, Processing and Learning
+## Compute, Data and Human Progress
 
-Lots of data is easy to collect — the hard part is making it useful. Data has to be persisted, processed to find what is relevant, and pruned of what is not. Reducing the noise reduces the cost to store and mine it. Data arrives in many formats and through many channels in the Cloud, and that continuous growth of information is what makes this space endlessly interesting.
+Data holds what we have seen and what we know. Compute turns it into something we can learn from. Neither one does much alone. Together they help people learn, create and move forward faster.
 
-I am drawn to the full arc: storage, processing, mining, and building the context layers that make learning from data — through AI and ML — feel seamless rather than bolted on.
+**Data** is easy to collect. The hard part is making it useful. It has to be stored, processed to find what is relevant, and cleared of what is not. Less noise means lower cost and better answers.
 
 {{< figure src="data-deluge.jpeg" alt="Data Deluge" >}}
+
+**Compute** brings that data to life. It searches, finds patterns and trains the AI models we now work with every day. As compute gets faster, the time between a question and an answer gets shorter.
+
+**Creativity** is where the two pay off. When an idea takes hours to test instead of months, people can try more of them, drop the weak ones early and build on the good ones. The machine does the heavy processing. People bring the curiosity and the judgment, and decide what is worth making.
+
+This is why I enjoy the full path, from storage and processing to the context layers that help AI learn from data. Better compute and better data lead to more creative work, sooner. That is how we speed up progress for everyone.
 
 ---
 
