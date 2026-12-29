@@ -1,12 +1,11 @@
-{{- /* Contact icons, using links and contactLinks under [author] in params.toml.
+{{- /* Contact icons, using links under [author] in params.toml.
   The theme's email.js turns the encoded address into a mailto link. */ -}}
 {{- $newTab := partial "new-tab-note.html" true -}}
 {{- $urls := dict -}}
 {{- range site.Params.Author.links }}{{ $urls = merge $urls . }}{{ end -}}
-{{- range site.Params.Author.contactLinks }}{{ $urls = merge $urls . }}{{ end -}}
 {{- $sites := slice
   (dict "key" "github" "label" "GitHub" "icon" "github")
-  (dict "key" "twitter" "label" "X" "icon" "x-twitter")
+  (dict "key" "x-twitter" "label" "X" "icon" "x-twitter")
   (dict "key" "linkedin" "label" "LinkedIn" "icon" "linkedin")
   (dict "key" "claude" "label" "Claude" "icon" "claude")
 -}}

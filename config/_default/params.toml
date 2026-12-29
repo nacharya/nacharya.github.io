@@ -29,13 +29,10 @@ recentLimit = 5
   bio = "Cloud, Data Engineering, Data Science & AI"
   links = [
     { github = "https://github.com/nacharya" },
-    { twitter = "https://x.com/xdatanext" },
-    { email = "mailto:nabin.acharya@gmail.com" },
-  ]
-  # Shown only in the Contact section of the About page
-  contactLinks = [
+    { x-twitter = "https://x.com/xdatanext" },
     { linkedin = "https://www.linkedin.com/in/nabinacharya/" },
     { claude = "https://claude.ai/u/nacharya" },
+    { email = "mailto:nabin.acharya@gmail.com" },
   ]
 
 [article]

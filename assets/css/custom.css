@@ -42,3 +42,35 @@
   background-color: #0b5cd5;
   color: #fff;
 }
+
+/* A photo and a diagram next to each other, with one caption under both.
+   They stack on narrow screens so the diagram stays readable */
+.photo-pair {
+  display: grid;
+  gap: 1rem;
+  margin: 1.75rem 0 0.6rem;
+}
+.photo-pair figure {
+  margin: 0;
+}
+.photo-pair img {
+  width: 100%;
+}
+@media (min-width: 640px) {
+  .photo-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .photo-pair img {
+    height: 100%;
+    aspect-ratio: 10 / 11;
+    object-fit: cover;
+  }
+}
+.photo-pair-caption {
+  margin-bottom: 2rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.photo-pair-caption p {
+  margin: 0 0 0.25rem;
+}
