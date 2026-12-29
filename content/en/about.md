@@ -10,7 +10,17 @@ draft: false
 
 Data holds what we have seen and what we know. Compute turns it into something we can learn from. Neither one does much alone. Together they help people learn, create and move forward faster.
 
-{{< figure src="compute-data-progress.svg" alt="Diagram: data and compute lead to learning, then creativity, then progress" >}}
+<div class="photo-pair">
+{{< figure src="annapurna-rivers.jpg" alt="Two streams join into one turquoise river below snowy Annapurna peaks in Nepal" >}}
+{{< figure src="compute-data-progress.svg" alt="Diagram: data and compute join at learning, then lead to creativity and progress" >}}
+</div>
+<div class="photo-pair-caption">
+
+Two rivers meet near Annapurna, Nepal, and carry on as one. Data and compute work the same way.
+
+<small>Photo: [Marsyangdi and Jharsang Khola](https://commons.wikimedia.org/wiki/File:Confluence_of_Marsyagdi_and_Jharsang_Khola,_Annapurna_Himal.jpg) by Francois Blanco, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), resized and cropped</small>
+
+</div>
 
 **Data** is easy to collect. The hard part is making it useful. It has to be stored, processed to find what is relevant, and cleared of what is not. Less noise means lower cost and better answers.
 

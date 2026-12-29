@@ -1,0 +1,22 @@
+{{/* Replaces the theme's version to give each icon a proper name.
+  Used on the home page and in the author box. Links come from params.toml. */}}
+{{- $labels := dict "github" "GitHub" "x-twitter" "X" "linkedin" "LinkedIn" "claude" "Claude" "email" "Email" -}}
+{{ with .Site.Params.Author.links }}
+  <div class="flex flex-wrap text-neutral-400 dark:text-neutral-500 space-x-2">
+    {{ range $links := . }}
+      {{ range $name, $url := $links }}
+        {{ $isEmail := eq $name "email" }}
+        {{ $label := printf "%s%s" (index $labels $name | default ($name | title)) (partial "new-tab-note.html" (not $isEmail)) }}
+        <a
+          class="{{ cond $isEmail "email-link" "" }} hover:text-primary-700 dark:hover:text-primary-400"
+          href="{{ cond $isEmail "#" ($url | safeURL) }}"
+          {{ if $isEmail }}data-email="{{ $url | base64Encode }}"{{ else }}target="_blank"{{ end }}
+          aria-label="{{ $label }}"
+          title="{{ $label }}"
+          rel="me noopener noreferrer"
+          ><span class="inline-block align-text-bottom">{{ partial "icon.html" $name }}</span></a
+        >
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}
