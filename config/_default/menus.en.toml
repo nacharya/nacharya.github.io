@@ -17,3 +17,8 @@
   name = "About"
   pageRef = "about"
   weight = 40
+
+[[footer]]
+  name = "Privacy"
+  pageRef = "privacy"
+  weight = 10
