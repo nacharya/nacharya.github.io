@@ -10,9 +10,9 @@ draft: false
 
 Data holds what we have seen and what we know. Compute turns it into something we can learn from. Neither one does much alone. Together they help people learn, create and move forward faster.
 
-**Data** is easy to collect. The hard part is making it useful. It has to be stored, processed to find what is relevant, and cleared of what is not. Less noise means lower cost and better answers.
+{{< figure src="compute-data-progress.svg" alt="Diagram: data and compute lead to learning, then creativity, then progress" >}}
 
-{{< figure src="data-deluge.jpeg" alt="Data Deluge" >}}
+**Data** is easy to collect. The hard part is making it useful. It has to be stored, processed to find what is relevant, and cleared of what is not. Less noise means lower cost and better answers.
 
 **Compute** brings that data to life. It searches, finds patterns and trains the AI models we now work with every day. As compute gets faster, the time between a question and an answer gets shorter.
 

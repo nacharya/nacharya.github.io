@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="1320" height="700" role="img" aria-label="Data and compute lead to learning, creativity and progress" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect width="660" height="350" rx="12" fill="#eef4fd"/>
+  <g fill="none" stroke="#0b5cd5" stroke-width="5" stroke-linecap="round">
+    <path d="M95 85L265 165M95 245L265 165M265 165H575"/>
+  </g>
+  <g fill="#0b5cd5">
+    <circle cx="95" cy="85" r="38"/><circle cx="95" cy="245" r="38"/>
+    <circle cx="265" cy="165" r="38"/><circle cx="420" cy="165" r="38"/>
+  </g>
+  <circle cx="575" cy="165" r="44" fill="#ffb454"/>
+  <g fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Data: storage cylinder -->
+    <ellipse cx="95" cy="72" rx="16" ry="6"/>
+    <path d="M79 72v26c0 3.300 7.200 6 16 6s16-2.700 16-6V72M79 85c0 3.300 7.200 6 16 6s16-2.700 16-6"/>
+    <!-- Compute: chip -->
+    <rect x="82" y="232" width="26" height="26" rx="3"/><rect x="91" y="241" width="8" height="8"/>
+    <path d="M89 232v-7M101 232v-7M89 265v-7M101 265v-7M82 239h-7M82 251h-7M115 239h-7M115 251h-7"/>
+    <!-- Learning: open book -->
+    <path d="M265 153c-5-5-12-6-20-6v30c8 0 15 1 20 6 5-5 12-6 20-6v-30c-8 0-15 1-20 6zM265 153v30"/>
+    <!-- Creativity: light bulb -->
+    <path d="M413 177c0-5-8-8-8-17a15 15 0 0 1 30 0c0 9-8 12-8 17zM414 184h12"/>
+  </g>
+  <!-- Progress: rising arrow -->
+  <path d="M556 180l13-13 8 8 18-21M582 153h13v13" fill="none" stroke="#14213d" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#14213d" font-size="25" font-weight="600" text-anchor="middle">
+    <text x="95" y="152">Data</text><text x="95" y="314">Compute</text>
+    <text x="265" y="234">Learning</text><text x="420" y="234">Creativity</text><text x="575" y="240">Progress</text>
+  </g>
+</svg>
