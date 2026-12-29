@@ -1,13 +1,13 @@
 ---
 title: "Privacy"
-description: "What this site collects, and how ads and cookies work here."
+description: "What this site collects, and how ads, cookies and visitor counts work here."
 date: 2026-12-29T14:00:00-08:00
 draft: false
 showAuthor: false
 showReadingTime: false
 ---
 
-This is a personal blog. I don't ask you to sign up, and I don't collect or sell your personal information. A few outside services do handle some data when you visit. Here is what they are.
+This is a personal blog. I don't ask you to sign up, and I don't sell your personal information. A few outside services do handle some data when you visit. Here is what they are.
 
 ## Ads and cookies
 
@@ -19,6 +19,13 @@ This site uses [Google AdSense](https://adsense.google.com/), which may show ads
 - You can also opt out of personalized ads from many other vendors at [aboutads.info](https://www.aboutads.info/).
 
 Google explains more in [how it uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+
+## Counting readers
+
+This site uses [Google Analytics](https://policies.google.com/technologies/partner-sites) to see how many people visit, which pages they read, which links they follow, and roughly where they are. It uses cookies to do this. I use it to decide what to write about, not to identify you.
+
+- In Europe, the UK and Switzerland, Analytics cookies stay off unless you agree. Google still gets basic information about the visit, without cookies.
+- Anywhere, you can block it with Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout).
 
 ## Hosting
 

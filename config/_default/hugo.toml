@@ -12,6 +12,10 @@ enableEmoji = true
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
+# Google Analytics, property "N Acharya blog"
+[services.googleAnalytics]
+  ID = "G-Y0G9F9K02S"
+
 [taxonomies]
   tag = "tags"
   category = "categories"
