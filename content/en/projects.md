@@ -8,12 +8,43 @@ draft: false
 
 ### [Wealth Forecast](https://github.com/nacharya/wfc)
 
-Wealth Forecast is a personal finance and stock prediction application that pulls live market data from Yahoo Finance to build and manage an investment portfolio. It applies machine learning models — SVM, Random Forest, and Linear Regression — to generate financial predictions, letting you compare approaches side by side and arrive at a more robust forecast. The tool works both as a command-line application and as an interactive Jupyter notebook, supporting workflows from quick portfolio snapshots to deeper quantitative analysis of holdings and buy/sell history. A Streamlit-based web interface is also available for a more visual experience.
+**A personal finance app that tracks a portfolio and predicts stock prices.**
+
+It pulls live market data from [Yahoo Finance](https://finance.yahoo.com/) and uses it to build and manage an investment portfolio. You can run different prediction models side by side and compare what each one says.
+
+- **Models:** [SVM](https://scikit-learn.org/stable/modules/svm.html), [Random Forest](https://scikit-learn.org/stable/modules/ensemble.html#random-forests-and-other-randomized-tree-ensembles) and [Linear Regression](https://scikit-learn.org/stable/modules/linear_model.html)
+- **Portfolio:** quick snapshots, or a deeper look at holdings and buy/sell history
+- **Ways to use it:** the command line, a [Jupyter](https://jupyter.org/) notebook or a [Streamlit](https://streamlit.io/) web page
 
 ### [Playground](https://github.com/nacharya/playground)
 
-Playground is a polyglot monorepo built to explore and compare modern languages and frameworks at production quality. It runs six services side by side — Go, Rust, Python, TypeScript, F#, and React — all wired together over a shared gRPC contract defined in Protobuf3, with the full stack orchestrated via Docker Compose. Each service demonstrates idiomatic patterns for its language: Go worker pools and channel pipelines, Rust async/await with Actix-web and Tonic, PyTorch CNN training with live Streamlit charts, TypeScript end-to-end type safety with tRPC and WebSockets, F# discriminated unions and Railway-oriented programming, and React with Zustand, React Query, and drag-and-drop Kanban. Infrastructure-as-code for AWS, Azure, and GCP is included via Terraform modules. It serves as both a learning reference and a living testbed for architectural patterns across the stack.
+**One repo to explore and compare modern languages and frameworks.**
+
+Six services run side by side, each written the way its own language does things best. They share one [gRPC](https://grpc.io/) contract defined in [Protobuf](https://protobuf.dev/), and [Docker Compose](https://docs.docker.com/compose/) starts them all together.
+
+- **[Go](https://go.dev/):** worker pools and channel pipelines
+- **[Rust](https://www.rust-lang.org/):** async/await with [Actix Web](https://actix.rs/) and [Tonic](https://github.com/hyperium/tonic)
+- **[Python](https://www.python.org/):** [PyTorch](https://pytorch.org/) CNN training with live Streamlit charts
+- **[TypeScript](https://www.typescriptlang.org/):** end-to-end type safety with [tRPC](https://trpc.io/), plus WebSockets
+- **[F#](https://fsharp.org/):** discriminated unions and [Railway-oriented programming](https://fsharpforfunandprofit.com/rop/)
+- **[React](https://react.dev/):** a drag-and-drop Kanban board with [Zustand](https://zustand.docs.pmnd.rs/) and [React Query](https://tanstack.com/query/latest)
+
+It also includes [Terraform](https://developer.hashicorp.com/terraform) modules for AWS, Azure and GCP. I use it both to learn and to try out new architecture ideas.
 
 ### [Looma](https://www.looma.education/)
 
-Looma — developed by VillageTech Solutions (founded 1996, rebranded Looma Education in 2019) — is a solar-powered, self-contained educational platform designed to bring high-quality digital learning to schools in rural Nepal with little to no electricity or internet connectivity. The device packages a projector, computer, speakers, and a full offline copy of the Nepali government curriculum into a portable, rugged unit — a "world in a box" — enabling teachers to deliver interactive, media-rich lessons in the most remote classrooms. My involvement spans from 2012 to the present and has touched nearly every layer of the system: early hardware design and field deployment, core software development, cloud enablement to scale content delivery and management, containerization to simplify deployment and updates across distributed devices, and most recently AI and LLM integration to enhance learning experiences. Looma has since been deployed across hundreds of schools, earned recognition from Stanford and international development organizations, and remains one of the most meaningful intersections of technology and human impact I have worked on.
+**A solar-powered classroom in a box for rural schools in Nepal.**
+
+Many of these schools have little or no electricity or internet. [Looma](https://www.looma.education/) puts a projector, a computer, speakers and a full offline copy of the Nepali government curriculum into one rugged, portable unit. Teachers can then give interactive lessons in the most remote classrooms.
+
+It was developed by [VillageTech Solutions](https://villagetechsolutions.org/), founded in 1996, which became Looma Education in 2019.
+
+I have been involved since 2012, in nearly every part of the system:
+
+- **Hardware:** early design and field deployment
+- **Software:** core development
+- **Cloud:** delivering and managing content at a larger scale
+- **Containers:** simpler setup and updates across many devices
+- **AI and LLMs:** my most recent work, to improve how students learn
+
+Looma Boxes are now in [more than 80 village schools](https://www.looma.education/), reaching over 8,000 students. Stanford Magazine told the story in [The World in a Box](https://stanfordmag.org/contents/the-world-in-a-box). It is still one of the most meaningful places where I have seen technology and human impact meet.
