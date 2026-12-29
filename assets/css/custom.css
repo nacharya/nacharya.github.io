@@ -65,6 +65,11 @@
     aspect-ratio: 10 / 11;
     object-fit: cover;
   }
+  /* Never trim a diagram, only photos */
+  .photo-pair img[src$=".svg"] {
+    object-fit: contain;
+    background-color: #eef4fd;
+  }
 }
 .photo-pair-caption {
   margin-bottom: 2rem;
