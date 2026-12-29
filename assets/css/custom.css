@@ -1,0 +1,19 @@
+/* Two photos per row, all the same shape. Used on the About page */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.photo-grid figure {
+  margin: 0;
+}
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.photo-grid figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}

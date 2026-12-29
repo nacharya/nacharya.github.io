@@ -50,14 +50,9 @@ I live in the SF Bay Area and spend weekends hiking the hills or playing golf.
 
 ## Around the Bay
 
-### San Jose & [Los Gatos](https://www.losgatosca.gov/515/About-Los-Gatos)
-{{< figure src="san-jose.jpg" alt="San Jose" >}}
-
-### Sierra Trail — Milpitas
-{{< figure src="SierraTrail.jpg" alt="Sierra Trail" >}}
-
-### Tilden Park — Berkeley
-{{< figure src="tilden-par3.jpg" alt="Tilden Park" >}}
-
-### Kite Surfing — Pacific Coast
-{{< figure src="PacificKiteSurf.jpg" alt="Kite Surfing" >}}
+<div class="photo-grid">
+{{< figure src="san-jose.jpg" alt="San Jose" caption="San Jose & [Los Gatos](https://www.losgatosca.gov/515/About-Los-Gatos)" >}}
+{{< figure src="SierraTrail.jpg" alt="Sierra Trail" caption="Sierra Trail, Milpitas" >}}
+{{< figure src="tilden-par3.jpg" alt="Tilden Park" caption="Tilden Park, Berkeley" >}}
+{{< figure src="PacificKiteSurf.jpg" alt="Kite Surfing" caption="Kite surfing, Pacific Coast" >}}
+</div>
