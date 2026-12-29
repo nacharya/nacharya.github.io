@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Hugo-based static blog deployed to GitHub Pages at `nacharya.github.io`. Uses the **Blowfish** theme (`terminal` color scheme, dark mode) managed as a Git submodule.
+Hugo-based static blog deployed to GitHub Pages at `nacharya.github.io`. Uses the **Blowfish** theme (`github` color scheme, light mode by default) managed as a Git submodule.
 
 ## Common Commands
 

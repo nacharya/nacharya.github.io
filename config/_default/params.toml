@@ -2,8 +2,8 @@
 # Get this from https://adsense.google.com → Account → Account information
 google_adsense = "ca-pub-6776231617194991"
 
-colorScheme = "terminal"
-defaultAppearance = "dark"
+colorScheme = "github"
+defaultAppearance = "light"
 autoSwitchAppearance = false
 
 enableSearch = true
