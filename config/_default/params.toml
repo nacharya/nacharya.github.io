@@ -32,6 +32,11 @@ recentLimit = 5
     { twitter = "https://x.com/xdatanext" },
     { email = "mailto:nabin.acharya@gmail.com" },
   ]
+  # Shown only in the Contact section of the About page
+  contactLinks = [
+    { linkedin = "https://www.linkedin.com/in/nabinacharya/" },
+    { claude = "https://claude.ai/u/nacharya" },
+  ]
 
 [article]
   showDate = true

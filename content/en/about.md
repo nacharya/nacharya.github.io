@@ -46,7 +46,7 @@ A personal belief: it is best to spend time making this world a better place for
 
 I live in the SF Bay Area and spend weekends hiking the hills or playing golf.
 
-[nabin.acharya@gmail.com](mailto:nabin.acharya@gmail.com)
+{{< contact-icons >}}
 
 ---
 
