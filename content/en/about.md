@@ -12,7 +12,7 @@ Data holds what we have seen and what we know. Compute turns it into something w
 
 <div class="photo-pair">
 {{< figure src="annapurna-rivers.jpg" alt="Two streams join into one turquoise river below snowy Annapurna peaks in Nepal" >}}
-{{< figure src="compute-data-progress.svg" alt="Diagram: data and compute join at learning, then lead to creativity and progress" >}}
+{{< figure src="data-compute-flow.svg" alt="Diagram: data and compute join at learning, then lead to creativity and progress" >}}
 </div>
 <div class="photo-pair-caption">
 
