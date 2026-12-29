@@ -100,3 +100,5 @@ Full reference: https://www.webfx.com/tools/emoji-cheat-sheet/
 GitHub Actions (`.github/workflows/hugo.yml`) builds with Hugo 0.173.1 extended and deploys to GitHub Pages on push to `master`. Uses `submodules: recursive` to fetch Blowfish.
 
 Pull requests to `master` run the same build without deploying. The build fails on any Hugo warning or broken internal link (`scripts/check_links.py`), and a failed build is never deployed.
+
+`public/` is Hugo's output and is not tracked in git. Publish by merging to `master`.

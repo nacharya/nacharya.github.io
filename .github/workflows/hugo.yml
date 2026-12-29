@@ -52,7 +52,7 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
-      # Built in a clean folder, because old files committed in public/ would hide broken links
+      # Built in its own folder, separate from the one that gets deployed
       - name: Check the build (fails on any Hugo warning)
         run: |
           hugo \
