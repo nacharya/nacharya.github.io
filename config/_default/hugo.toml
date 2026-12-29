@@ -8,6 +8,10 @@ enableEmoji = true
   [[module.imports]]
     path = 'modules/google-adsense'
 
+# JSON creates index.json, which the site search reads
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [taxonomies]
   tag = "tags"
   category = "categories"
