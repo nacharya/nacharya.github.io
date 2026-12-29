@@ -97,4 +97,4 @@ Full reference: https://www.webfx.com/tools/emoji-cheat-sheet/
 ---
 
 ## CI/CD
-GitHub Actions (`.github/workflows/hugo.yml`) builds with Hugo 0.157.0 extended and deploys to GitHub Pages on push to `master`. Uses `submodules: recursive` to fetch Blowfish.
+GitHub Actions (`.github/workflows/hugo.yml`) builds with Hugo 0.173.1 extended and deploys to GitHub Pages on push to `master`. Uses `submodules: recursive` to fetch Blowfish.
