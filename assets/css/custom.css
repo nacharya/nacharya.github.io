@@ -17,3 +17,28 @@
   font-size: 0.875rem;
   line-height: 1.35;
 }
+
+/* Round icons in the Contact section of the About page */
+.contact-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+.contact-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(127, 140, 160, 0.45);
+  border-radius: 9999px;
+  color: inherit;
+  font-size: 1.25rem;
+}
+.contact-icons a:hover,
+.contact-icons a:focus-visible {
+  border-color: #0b5cd5;
+  background-color: #0b5cd5;
+  color: #fff;
+}
