@@ -1,5 +1,5 @@
 baseURL = 'https://nacharya.github.io/'
-languageCode = 'en'
+locale = 'en'
 title = 'N Acharya'
 theme = 'blowfish'
 enableEmoji = true
