@@ -1,25 +1,29 @@
 # Sample workflow for building and deploying a Hugo site to GitHub Pages
-name: Deploy Hugo site to Pages
+name: Check and deploy Hugo site
 
 on:
   # Runs on pushes targeting the default branch
   push:
     branches: ["master"]
 
+  # Builds and checks pull requests, without deploying them
+  pull_request:
+    branches: ["master"]
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+# Read-only by default. Only the deploy job can write to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+# Pull requests get their own group, where a new push replaces the older run.
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 # Default to bash
 defaults:
@@ -48,6 +52,16 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
+      # Built in a clean folder, because old files committed in public/ would hide broken links
+      - name: Check the build (fails on any Hugo warning)
+        run: |
+          hugo \
+            --minify \
+            --panicOnWarning \
+            --baseURL "https://nacharya.github.io/" \
+            --destination "${{ runner.temp }}/site"
+      - name: Check internal links
+        run: python3 scripts/check_links.py "${{ runner.temp }}/site" "https://nacharya.github.io/"
       - name: Build with Hugo
         env:
           # For maximum backward compatibility with Hugo modules
@@ -58,12 +72,17 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
 
   # Deployment job
   deploy:
+    if: github.event_name != 'pull_request'
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
