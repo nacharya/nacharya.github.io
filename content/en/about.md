@@ -4,6 +4,8 @@ date: 2021-11-27T18:19:10-08:00
 draft: false
 ---
 
+{{< figure src="nacharya-scene.jpg" alt="Illustration of N Acharya at a desk overlooking the coast at sunset" >}}
+
 ## Data, Processing and Learning
 
 Lots of data is easy to collect — the hard part is making it useful. Data has to be persisted, processed to find what is relevant, and pruned of what is not. Reducing the noise reduces the cost to store and mine it. Data arrives in many formats and through many channels in the Cloud, and that continuous growth of information is what makes this space endlessly interesting.

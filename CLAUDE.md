@@ -12,9 +12,6 @@ Hugo-based static blog deployed to GitHub Pages at `nacharya.github.io`. Uses th
 # Local development with drafts
 ./review.sh          # runs: hugo server -D
 
-# Build and deploy to GitHub Pages
-./deploy.sh
-
 # Create a new blog post
 hugo new posts/filename.md
 
